@@ -97,4 +97,8 @@ Review each destroy plan against the intended account and verify that the billab
 
 - [Architecture and runtime trade-offs (한국어)](docs/architecture.md) · [Implementation plan (한국어)](docs/plan.md)
 - [AWS Community Day slides, narration, and recording guide (한국어)](demo/README.md)
-- [My merged contributions to Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pulls?q=is%3Apr+is%3Amerged+author%3AYoungJinJung) · [Upstream project](https://github.com/kubernetes-sigs/agent-sandbox)
+
+## Related open-source contributions
+
+- **[Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pulls?q=is%3Apr+is%3Amerged+author%3AYoungJinJung)** manages the sandbox lifecycle in this demo. My contributions include [file metadata support in sandboxd](https://github.com/kubernetes-sigs/agent-sandbox/pull/2269) and [per-sandbox gateway tokens in the OpenClaw example](https://github.com/kubernetes-sigs/agent-sandbox/pull/2263).
+- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+is%3Amerged+author%3AYoungJinJung)** is a separate project. I improved how its `execd` runtime handles [invalid session mounts](https://github.com/opensandbox-group/OpenSandbox/pull/3666) and [out-of-range timeouts](https://github.com/opensandbox-group/OpenSandbox/pull/3693). This EKS demo runs without OpenSandbox.
